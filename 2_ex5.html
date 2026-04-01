@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2_ex5</title>
+</head>
+<body>
+
+<section>
+  <p><b>Bài 1:</b> Tạo bảng có chứa thông tin sản phẩm trong cửa hàng của bạn</p>
+  <h2 style="margin-left: 160px;">My Store</h2>
+    <table border="1" cellspacing="1" cellpadding="20">
+        <thead>
+            <tr>
+            <th >Item photo</th>
+            <th>Name</th>
+            <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td style="text-align: center; vertical-align: middle;"><img width="150" height="100" src="https://cdn.britannica.com/24/174524-050-A851D3F2/Oranges.jpg" alt="" style="border-radius: 30px;"></td>
+            <td style="text-align: center; vertical-align: middle;">Orange</td>
+            <td style="text-align: center; vertical-align: middle;">&#36;1 ea.</td>
+            </tr>
+            
+            <tr>
+            <td style="text-align: left; vertical-align: middle;"><img src="https://cdn.britannica.com/24/174524-050-A851D3F2/Oranges.jpgaa" alt="&#160;" style="border-radius: 30px;"></td>
+            <td style="text-align: center; vertical-align: middle;">Banana</td>
+            <td style="text-align: center; vertical-align: middle;">&#36;0.75/lb</td>
+            </tr>
+            
+            <tr>
+            <td style="text-align: center; vertical-align: middle;"><img width="150" height="100" src="https://82e.com/cdn/shop/articles/Spotlight_on_our_Indian_Ingredient__Pomegranate-thumbnial_1.jpg?v=1715153997" alt="" style="border-radius: 30px;"></td>
+            <td style="text-align: center; vertical-align: middle;">Pomegranates</td>
+            <td style="text-align: center; vertical-align: middle;">3 for &#36;5</td>
+            </tr>
+            
+            <tr>
+            <td style="text-align: left; vertical-align: middle;"><img src="https://cdn.britannica.com/24/174524-050-A851D3F2/Oranges.jpgaa" alt="&#160;" style="border-radius: 30px;"></td>
+            <td style="text-align: center; vertical-align: middle;">Gummy Bears</td>
+            <td style="text-align: center; vertical-align: middle;">&#36;6 per bag</td>
+            </tr>
+            
+            <tr>  
+            <td style="text-align: center; vertical-align: middle;"><img width="150" height="100" src="https://extension.colostate.edu/wp-content/uploads/2025/10/Colorado-Broccoli-3-1024x768-1.jpg" alt="" style="border-radius: 30px;"></td>
+            <td style="text-align: center; vertical-align: middle;">Brocoli</td>
+            <td style="text-align: center; vertical-align: middle;">&#36;3 a head</td>
+            </tr>
+        </tbody>
+    </table>
+    <br/>
+    <hr/>
+</section>
+
+<section>
+
+    <div><p><b>Bài 2:</b> Tạo form đặt phòng khách sạn:</p></div>
+    <h2>Booking Form</h2>
+    <form action="http://abcbcaabc123.bab" method="post">
+        <div style="margin-bottom: 10px;">
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name">
+        </div>
+        <div style="margin-bottom: 10px;">
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        </div>
+        <div style="margin-bottom: 10px;">
+        <label for="tel">Phone:</label>
+        <input type="tel" pattern="[0-9]{3}[0-9]{4}[0-9]{3}" name="tel" id="tel">
+        </div>
+         <div style="margin-bottom: 10px;">
+        <label for="Date">Date:</label>
+        <input type="date" name="Date" id="Date">
+        </div>
+         <div style="margin-bottom: 10px;">
+        <label for="Time">Time:</label>
+        <input type="time" name="Time" id="Time">
+        </div>
+         <div style="margin-bottom: 10px;">
+        <label for="nog">Number of Guests:</label>
+        <input type="number" min="0" max="20" name="nog" id="nog">
+        </div>
+        <button>Submit</button>
+    </form>
+    <br/>
+    <hr/>
+</section>
+
+<section>
+
+    <p><b>Bài 3:</b> Tạo form mua xe</p>
+    <h2>Car Purchase Form</h2>
+    <form action="http://abcbcaabc123.bab" method="post">
+        <div style="margin-bottom: 10px;">
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name">
+        </div>
+        <div style="margin-bottom: 10px;">
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        </div>
+        <div style="margin-bottom: 10px;">
+        <label for="tel">Phone:</label>
+        <input type="tel" pattern="[0-9]{3}[0-9]{4}[0-9]{3}" name="tel" id="tel">
+        </div>
+        <div style="margin-bottom: 10px;">
+        <label for="car-model">Choose a Car:</label>
+            <select name="car-model" id="car-model">
+                <option value="car-model1">Model 1</option>
+                <option value="car-model2">Model 2</option>
+                <option value="car-model3">Model 3</option>
+            </select>
+        </div>
+         <div style="margin-bottom: 10px;">
+            <label for="car-color">Choose a Color:</label>
+            <select name="car-color" id="car-color">
+                <option value="red">Red</option>
+                <option value="white">White</option>
+                <option value="pink">Pink</option>
+            </select>
+        </div>
+        <div style="margin-bottom: 10px;">
+        <label for="Quantity">Quantity:</label>
+        <input type="number" name="quantity" id="quantity" min="0" max="999">
+        </div>
+        <div style="margin-bottom: 10px;">
+        <label for="deliver-date">Delivery Date:</label>
+        <input type="date" name="deliver-date" id="deliver-date">
+        </div>
+        <button>Submit</button>
+    <br/>
+    <hr/>
+</section>
+
+</body>
+</html>
